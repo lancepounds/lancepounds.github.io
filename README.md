@@ -62,6 +62,14 @@ carried over from it: the **Make a sentence** button needs the Claude
 runtime and won't work on GitHub Pages, and saved phrases stay in one browser
 rather than syncing between devices.
 
+## Date Ranger
+
+Date Ranger is a comic website with a small playable game. Its files live in
+the `date-ranger/` folder and open in a window on the desktop, from the Start
+menu, or with Alt+Shift+8. The window loads
+https://lancepounds.github.io/date-ranger/. Edit `date-ranger/index.html` to
+change the page.
+
 ## Making changes, continued
 
 - **Adding a window:** copy a whole `<section class="win">` block, give it a new
